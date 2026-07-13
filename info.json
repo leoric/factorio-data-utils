@@ -1,0 +1,9 @@
+{
+  "name": "data-utils",
+  "version": "0.10.2",
+  "title": "DataCpt Utils",
+  "author": "DataCpt",
+  "dependencies": ["base >= 2.0"],
+  "description": "DataCpt utility mod to avoid repeating code.",
+  "factorio_version": "2.0"
+}

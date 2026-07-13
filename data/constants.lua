@@ -1,0 +1,5 @@
+CHUNK_SIZE = 32
+
+SECOND = 60
+MINUTE = 60 * 60
+HOUR = 60 * 60 * 60
