@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.10.3
+Date: 2026.07.12
+  Modding:
+    - Updated to Factorio 2.1. No code changes were required; stays within fire-lights' declared
+      "data-utils >= 0.10, < 0.11" dependency range.
+---------------------------------------------------------------------------------------------------
 Version: 0.10.2
 Date: 2025.12.09
   Modding:
